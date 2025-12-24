@@ -1,0 +1,43 @@
+# General
+.DS_Store
+.idea
+.vscode/
+*.log
+*.tmp
+
+# Backend (Python/Django)
+fultang-backend/__pycache__/
+fultang-backend/*.pyc
+fultang-backend/venv/
+fultang-backend/env/
+fultang-backend/.env
+fultang-backend/db.sqlite3
+fultang-backend/staticfiles/
+fultang-backend/media/
+fultang-backend/celerybeat-schedule
+fultang-backend/*.pot
+fultang-backend/*.pyo
+fultang-backend/*.pyd
+fultang-backend/.Python
+fultang-backend/pip-log.txt
+fultang-backend/pip-delete-this-directory.txt
+fultang-backend/.tox/
+fultang-backend/.coverage
+fultang-backend/.coverage.*
+fultang-backend/.cache
+fultang-backend/nosetests.xml
+fultang-backend/coverage.xml
+fultang-backend/*.cover
+fultang-backend/*.mo
+
+# Frontend (Node/React)
+fultang-frontend/node_modules/
+fultang-frontend/dist/
+fultang-frontend/build/
+fultang-frontend/.env.local
+fultang-frontend/.env.development.local
+fultang-frontend/.env.test.local
+fultang-frontend/.env.production.local
+fultang-frontend/npm-debug.log*
+fultang-frontend/yarn-debug.log*
+fultang-frontend/yarn-error.log*
